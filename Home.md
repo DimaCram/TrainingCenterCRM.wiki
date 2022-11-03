@@ -1,0 +1,1 @@
+1. For the run project you should in PM run command EntityFrameworkCore\Update-Database
